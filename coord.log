@@ -1,0 +1,7 @@
+mode: keypair | prefix: "pipe" | suffix: "" | case-sensitive
+threads: 32 | target: 1 match | ~11.32M expected attempts
+
+listening on port 9999 for workers...
+  compiling ed25519 shader... ok
+worker connected: 127.0.0.1 (total: 1)
+[K  33.69M attempts | 16.81M/s | 0 found[K  67.62M attempts | 16.87M/s | 0 found[K[K1 match in 6.01s  (96.78M attempts, 16.09M/s)

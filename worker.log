@@ -1,0 +1,5 @@
+connecting to 127.0.0.1:9999...
+connected, receiving config...
+config: mode=keypair prefix="pipe" suffix=""
+  compiling ed25519 shader... ok
+[K  185.3K attempts | 92.4K/s | 0 found[K0 matches in 4.01s  (17.09M attempts, 4.27M/s)
